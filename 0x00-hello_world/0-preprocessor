@@ -1,0 +1,5 @@
+#!/usr/bin/bash
+#bash script that runs a C file through the preprocessor saving the result into a file
+
+gcc -E $CFILE -o c
+
