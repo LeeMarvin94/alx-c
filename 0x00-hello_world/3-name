@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+# Bash file that creates an executable named cisfun
+
+gcc $CFILE -o cisfun

@@ -1,0 +1,5 @@
+#!/usr/bin/bash
+#Bash script that generates the assembly code of a C code and save the result into another file
+
+gcc -S $CFILE -o main.s
+
