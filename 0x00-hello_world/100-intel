@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+# Bash script that generates the assembly code (intel syntax)
+
+gcc -S -masm=intel $CFILE -o main.s
